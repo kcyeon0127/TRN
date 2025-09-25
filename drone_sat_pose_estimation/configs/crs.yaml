@@ -1,0 +1,7 @@
+wgs84: EPSG:4326
+projected: EPSG:32652
+local_origin:
+  lat: 36.363000
+  lon: 127.347000
+  alt: 85.0
+  description: ENU origin for flight test site

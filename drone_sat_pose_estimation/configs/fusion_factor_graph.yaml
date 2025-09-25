@@ -1,0 +1,32 @@
+backend:
+  library: gtsam
+  optimizer: lm
+  max_iterations: 100
+  rel_tol: 1.0e-5
+variables:
+  pose:
+    prior_noise: [0.5, 0.5, 0.5, 0.05, 0.05, 0.05]
+  velocity:
+    prior_noise: [1.0, 1.0, 1.0]
+  biases:
+    prior_noise: [0.1, 0.1, 0.1, 0.01, 0.01, 0.01]
+factors:
+  imu_preintegration:
+    enable: true
+    accel_noise: 0.15
+    gyro_noise: 0.01
+    accel_bias_rw: 1.0e-4
+    gyro_bias_rw: 1.0e-5
+  gnss:
+    enable: true
+    noise: [2.0, 2.0, 3.0]
+  vo:
+    enable: true
+    noise: [0.5, 0.5, 0.5, 0.02, 0.02, 0.02]
+  pnp:
+    enable: true
+    noise: [1.0, 1.0, 1.0, 0.05, 0.05, 0.05]
+  dem_alt:
+    enable: false
+loop_closure:
+  enable: false

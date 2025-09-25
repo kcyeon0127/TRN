@@ -1,0 +1,27 @@
+# Python environments
+.venv/
+.env
+__pycache__/
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+
+# Data artifacts
+competition_data/
+drone_sat_pose_estimation/data/
+drone_sat_pose_estimation/outputs/
+
+# Build / cache
+*.pyc
+*.pyo
+*.egg-info/
+.eggs/
+.dist/
+build/
+
+# Logs & reports
+*.log
+*.tmp
+.DS_Store

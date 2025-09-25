@@ -1,0 +1,30 @@
+state:
+  order: [x, y, z, vx, vy, vz, roll, pitch, yaw, bax, bay, baz, bgx, bgy, bgz]
+  init_cov_diag: [10, 10, 10, 5, 5, 5, 0.1, 0.1, 0.1, 0.01, 0.01, 0.01, 0.001, 0.001, 0.001]
+process_model:
+  type: ca_imu
+  dt_s: 0.01
+  noise_diag: [0.2, 0.2, 0.2, 0.1, 0.1, 0.1, 0.01, 0.01, 0.01]
+  bias_random_walk:
+    accel: 1.0e-4
+    gyro: 1.0e-5
+measurements:
+  vo:
+    enable: true
+    frame: body
+    noise_diag: [0.5, 0.5, 0.5, 0.02, 0.02, 0.02]
+  pnp:
+    enable: true
+    noise_diag: [1.0, 1.0, 1.0, 0.05, 0.05, 0.05]
+  gnss:
+    enable: true
+    noise_diag: [2.0, 2.0, 3.0]
+  dem_alt:
+    enable: true
+    variance: 4.0
+  imu:
+    enable: true
+    accel_noise: 0.15
+    gyro_noise: 0.01
+resampling:
+  mahalanobis_clip: 9.0

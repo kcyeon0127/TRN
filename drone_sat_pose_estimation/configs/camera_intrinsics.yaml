@@ -1,0 +1,17 @@
+sensor:
+  width_px: 3840
+  height_px: 2160
+  frame_rate_hz: 30
+intrinsics:
+  fx: 1450.0
+  fy: 1450.0
+  cx: 1920.0
+  cy: 1080.0
+  skew: 0.0
+distortion:
+  model: radtan
+  params: [0.01, -0.001, 0.0, 0.0]
+extrinsics:
+  T_bc:
+    translation: [0.0, 0.0, 0.0]
+    rotation_rpy_deg: [0.0, 0.0, 0.0]

@@ -1,0 +1,14 @@
+name: local_field_test
+frames_path: data/raw/drone/images
+video_path: data/raw/drone/video/GNU.mp4
+telemetry_csv: data/raw/drone/telemetry.csv
+telemetry_parquet: data/processed/telemetry.parquet
+satellite_rgb: data/raw/satellite/rgb/scene.tif
+dem: data/raw/satellite/dem/dem.tif
+sar: data/raw/satellite/sar/sar.tif
+vector_layers:
+  roads: data/raw/satellite/vector/roads.geojson
+  buildings: data/raw/satellite/vector/buildings.geojson
+calibration:
+  camera: data/raw/calibration/camera/intrinsics.yaml
+  imu: data/raw/calibration/imu/params.yaml

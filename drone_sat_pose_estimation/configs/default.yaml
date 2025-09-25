@@ -1,0 +1,33 @@
+seed: 42
+paths:
+  data_root: data
+  raw: data/raw
+  interim: data/interim
+  processed: data/processed
+  outputs: outputs
+logging:
+  level: INFO
+  log_dir: outputs/logs
+time_sync:
+  interpolation: linear
+  max_time_diff_s: 0.1
+crs:
+  geodetic: EPSG:4326
+  projected: EPSG:32652
+  local_origin:
+    lat: 36.363
+    lon: 127.347
+    alt: 85.0
+camera:
+  model: pinhole
+  intrinsics: configs/camera_intrinsics.yaml
+  distortion: [0.0, 0.0, 0.0, 0.0]
+matching:
+  detector: superpoint
+  matcher: superglue
+vision:
+  min_inliers: 20
+  ransac_reproj_thresh: 2.0
+fusion:
+  backend: ekf
+  config: configs/fusion_ekf.yaml
